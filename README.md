@@ -32,7 +32,7 @@
 <p><strong><a href="https://github.com/Leedong77/IEUM">이음 · IEUM</a></strong>　6인 팀</p>
 <p>여러 업체가 함께 쓰는 그룹웨어에서 공지·일정·지도를 맡았습니다. 개인 일정은 작성자만 삭제할 수 있어야 한다는 리뷰를 반영하고, 다른 사용자의 삭제 요청을 다루는 테스트를 PR에 포함했습니다.</p>
 <p><em>Java 11 · Spring MVC · MyBatis · Oracle · JSP</em></p>
-<p><a href="https://github.com/fds213/IEUM">팀 저장소</a> · <a href="https://github.com/Leedong77/IEUM#내가-맡은-부분-이동희">담당 기능과 협업</a></p>
+<p><a href="https://github.com/fds213/IEUM">팀 저장소</a> · <a href="https://github.com/Leedong77/IEUM#내가-맡은-부분-이동희">담당 기능과 협업</a> · <a href="https://github.com/fds213/IEUM/pulls?q=is%3Apr+author%3Ackdnffld13-crypto+is%3Amerged">당시 계정의 병합 PR 31건</a></p>
 </td>
 </tr>
 <tr>
