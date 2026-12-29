@@ -3,8 +3,6 @@
 공인중개사로 일하며 월세 입금 내역과 계약서를 매달 대조했습니다.  
 한 건씩 입력하던 일을 줄이려고 개발을 다시 공부했고, 지금은 직접 기획한 **임대장부**로 정산합니다.
 
-쌍용교육센터 Java 풀스택 과정 수료 · 인하공업전문대학 항공지리정보과 졸업
-
 ![Java 21](https://img.shields.io/badge/Java_21-B74A31?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-357632?style=flat-square) ![JPA](https://img.shields.io/badge/JPA-365575?style=flat-square) ![MyBatis](https://img.shields.io/badge/MyBatis-764055?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-24668A?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-34567A?style=flat-square)
 
 ## 프로젝트
@@ -14,7 +12,7 @@
 <td width="33%" align="center" valign="middle"><a href="https://github.com/hodogu-021025/haru-island"><img src="https://raw.githubusercontent.com/hodogu-021025/haru-island/8c7f29e06d48e9f0f5cc24d20f2a33f6d2d38592/shop.png" alt="상점 개발 화면과 테마 구매 예시" width="106"></a></td>
 <td width="67%" valign="middle">
 <p><strong><a href="https://github.com/hodogu-021025/haru-island">하루섬</a></strong>　7인 팀</p>
-<p>친구들과 3D 섬에서 일정을 공유하는 서비스입니다. 상점과 토스페이먼츠 테스트 결제·환불을 맡았습니다. 관리자가 지급 요청을 다시 보내도 재화가 한 번만 지급되도록 하는 작업에 참여했습니다.</p>
+<p>친구들과 3D 섬에서 일정을 공유하는 서비스입니다. 상점과 토스페이먼츠 테스트 결제·환불을 맡았습니다. 관리자가 같은 요청을 다시 보낼 때 재화가 두 번 지급되는 문제도 다뤘습니다.</p>
 <p><em>Java 21 · Spring Boot · JPA · PostgreSQL · React</em></p>
 <p><a href="https://github.com/hodogu-021025/haru-island/pulls?q=is%3Apr+author%3ALeedong77+is%3Amerged">내 PR 모아보기</a> · <a href="https://github.com/hodogu-021025/haru-island/pull/178">중복 지급 방지</a> · <a href="https://github.com/hodogu-021025/haru-island/pull/239">상점 화면</a></p>
 </td>
