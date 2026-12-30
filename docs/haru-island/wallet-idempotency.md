@@ -1,4 +1,4 @@
-# 관리자 재화 지급과 중복 요청
+# 관리자 재화 지급·회수 시 중복 요청 방지
 
 [하루섬 문서 모음](./README.md) · 담당 PR [#178](https://github.com/hodogu-021025/haru-island/pull/178)
 

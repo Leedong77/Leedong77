@@ -34,7 +34,7 @@ sequenceDiagram
         R->>D: CANCELED 기록
     else 거절 확인
         S->>R: 원래 시도 번호로 복구 요청
-        R->>D: 같은 시도인지 확인 후 DONE 복구 및 지갑 반환
+        R->>D: 같은 시도면 DONE 복구, 지갑이 있으면 조개 반환
     else 결과 불명확
         Note over S,D: REFUNDING 유지, 오류 기록
     end
