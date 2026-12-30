@@ -24,7 +24,7 @@
 <p><strong><a href="https://github.com/hodogu-021025/haru-island">하루섬</a></strong>　7인 팀</p>
 <p>친구들과 3D 섬에서 일정을 공유하는 서비스입니다. 상점과 토스페이먼츠 테스트 결제·환불을 맡았습니다. 관리자가 같은 요청을 다시 보낼 때 재화가 두 번 지급되는 문제도 다뤘습니다.</p>
 <p><em>Java 21 · Spring Boot · JPA · PostgreSQL · React</em></p>
-<p><a href="https://github.com/hodogu-021025/haru-island/pulls?q=is%3Apr+author%3ALeedong77+is%3Amerged">내 PR 모아보기</a> · <a href="https://github.com/hodogu-021025/haru-island/pull/178">중복 지급 방지</a> · <a href="https://github.com/hodogu-021025/haru-island/pull/239">상점 화면</a></p>
+<p><a href="https://github.com/hodogu-021025/haru-island/pulls?q=is%3Apr+author%3ALeedong77+is%3Amerged">내 PR 모아보기</a> · <a href="https://github.com/hodogu-021025/haru-island/pull/178">중복 지급 방지</a> · <a href="https://github.com/hodogu-021025/haru-island/pull/239">상점 화면</a> · <a href="https://github.com/Leedong77/Leedong77/blob/main/docs/haru-island/README.md">결제·환불 시퀀스와 중복 지급 처리</a></p>
 </td>
 </tr>
 <tr>
