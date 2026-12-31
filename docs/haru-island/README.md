@@ -14,7 +14,8 @@
 
 | 기능 | 팀 저장소 PR |
 | --- | --- |
-| 회원가입과 지갑 생성 | [#26](https://github.com/hodogu-021025/haru-island/pull/26) |
+| 회원가입 이벤트를 받아 지갑 생성 | [#15](https://github.com/hodogu-021025/haru-island/pull/15) |
+| 가입 실패 시 롤백 테스트 및 탈퇴 시 지갑 삭제 | [#26](https://github.com/hodogu-021025/haru-island/pull/26) |
 | 테스트 결제와 충전 | [#47](https://github.com/hodogu-021025/haru-island/pull/47) |
 | 관리자 환불 | [#86](https://github.com/hodogu-021025/haru-island/pull/86) |
 | 관리자 재화 중복 지급 방지 | [#178](https://github.com/hodogu-021025/haru-island/pull/178) |
